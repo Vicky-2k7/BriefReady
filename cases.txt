@@ -1,0 +1,25 @@
+Synthetic examples. Run with npm test. Each line gives input | expected review. Arrows mark edits.
+Build a website.|Website only. Ask for pages.
+Create a landing page.|One landing page. No additional pages.
+Add a contact form.|Form confirmed. Destination missing.
+Make a shop.|Shop requested. Payment method unresolved.
+Make it modern.|Ask for reference. No deliverables.
+Build a simple app.|App confirmed. Simple unclear.
+Ship ASAP.|No fixed deadline.
+Keep it affordable.|Budget missing. Ask for ceiling.
+No payments.|Exclusion only.
+Add search but no chat.|Search only. Exclude chat.
+Maybe a blog.|Ask about blog.
+Do not add a login unless needed.|No login commitment.
+Launch Monday. Launch Tuesday.|Resolve competing dates.
+Two pages. Actually three.|Flag revision for review.
+We supply copy. You supply copy.|Resolve owner.
+No ads. Include ads.|Conflict. No ad task.
+Three pages → Maybe three pages|Revoke quantity confirmation.
+Add search → No search|Remove search task.
+By 1 May 2027 → ASAP|Remove deadline.
+We provide photos → [delete clause]|Clear owner and quote.
+Build three pages.|Three pages confirmed.
+Add search and filters.|Two tasks with source spans.
+We supply copy by 1 May 2027.|Client owns copy. Date applies only to copy.
+Build a site under INR 50000.|Website confirmed. Budget cap only.
